@@ -8,9 +8,6 @@
 - Total count of nuclei detected , nr (int)
 - Nuclei configuration: Sizes, shapes and brightness, config (struct)
 
-## Counting Nuclei
-I use the function ```bwlabel``` to count the objects in the binary image. ```bwlabel``` function returns 2 output, the label matrix that contains the 8-connected objects found in the binary image, and the total number of connected objects found, which in this case is the total number of nuclei we have. We will have to assume that connected objects are counted as one nucleus even there should be more than 1.
-
 ## Nuclei Analysis
 Now that we have the label matrix for our image, we can easily analyse the nuclei and get the properties for each of the nuclei using the function called ```regionprops```. This function returns the measurements for the set of properties for each 8-connected object in the image.
 
