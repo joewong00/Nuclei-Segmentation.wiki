@@ -37,5 +37,4 @@ I then also calculated the overall average brightness and the maximum and minimu
 - Minimum : 5.23
 - Average : 78.43
 
-\
 As we can see that image 3 is having the highest brightness of detected nuclei and image 2 ishaving the lowest brightness of detected nuclei.
